@@ -1,9 +1,9 @@
-# fly.toml app configuration file generated for vault-5x43yg on 2026-12-09T13:58:34Z
+# fly.toml app configuration file generated for vault-l-chjg on 2026-12-09T15:53:25Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
-app = 'vault-5x43yg'
+app = 'vault-l-chjg'
 primary_region = 'iad'
 
 [build]
