@@ -817,7 +817,7 @@ function ProjectPageContent({ projectId }: { projectId: string }) {
             <input
               ref={fileInputRef}
               type="file"
-              accept="audio/*,video/mp4,video/quicktime,video/x-matroska,video/x-msvideo,video/webm"
+              accept="audio/*,.mp3,.wav,.m4a,.aac,.flac,.aif,.aiff,.ogg,.opus,.wma,video/mp4,video/quicktime,video/x-matroska,video/x-msvideo,video/webm"
               multiple
               className="hidden"
               onChange={handleFileInputChange}
